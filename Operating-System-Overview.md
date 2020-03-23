@@ -7,7 +7,7 @@ The [DelfiPQCore](https://github.com/DelfiSpace/DelfiPQcore) was initially plann
 This step should initialize the critical hardware components of the module. This ranges from general hardware in the MCU, such as initializing the clocks and busses, to specific hardware for this module, such as current sensors.
 
 # Execute Bootloader Routine
-One of the core features of the software is the possibility to load different software versions from the flash memory of the MCU. The specific workflow of the OTA Update and bootloader is discussed in a later section.
+One of the core features of the software is the possibility to load different software versions from the flash memory of the MCU. The specific workflow of the [OTA SOftware Update](https://github.com/DelfiSpace/DelfiPQcore/wiki/Over-The-Air-Software-Update) and bootloader is discussed in a later section.
 
 # Get Hardware Status
 
@@ -15,7 +15,7 @@ As soon as possible in the startup routine, critical hardware status indicators 
 
 # Task Execution Routine
 
-After the operating system has completed it’s boot steps it starts a continuous task execution routine, which can be considered a simple non-preemptive, non-prioritized, linear scheduler (round-robin). This is discussed further in a later section.
+After the operating system has completed it’s boot steps it starts a continuous task execution routine, which can be considered a simple non-preemptive, non-prioritized, linear scheduler ([Round Robin](https://en.wikipedia.org/wiki/Round-robin_scheduling)). This is discussed further in a later section.
 
 # Tasks & Services
 
