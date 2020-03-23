@@ -1,6 +1,6 @@
 The [DelfiPQCore](https://github.com/DelfiSpace/DelfiPQcore) was initially planned as a simple group of helper functions but has gradually evolved into a simple and light-weight satellite operating system.
 
-[[/images/OSOverview.png|right|frame|400px|Operating System Overview]]
+<img align="right" width="200" alt="Operating System Overview" src="https://raw.githubusercontent.com/wiki/DelfiSpace/DelfiPQcore/images/OSOverview.svg?sanitize=true">
 
 # Initialize Hardware
 
