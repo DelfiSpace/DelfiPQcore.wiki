@@ -4,10 +4,10 @@ The [DelfiPQCore](https://github.com/DelfiSpace/DelfiPQcore) was initially plann
 
 # Initialize Hardware
 
-This step should initialize the critical hardware components of the module. This ranges from general hardware in the MCU, such as initializing the clocks and busses, to specific hardware for this module, such as current sensors.
+This step should initialize the critical hardware components of the module. This ranges from general hardware in the [MCU](https://github.com/DelfiSpace/Delfi-PQ/wiki/Microcontroller), such as initializing the clocks and busses, to specific hardware for this module, such as current sensors.
 
 # Execute Bootloader Routine
-One of the core features of the software is the possibility to load different software versions from the flash memory of the MCU. The specific workflow of the [OTA Software Update](https://github.com/DelfiSpace/DelfiPQcore/wiki/Over-The-Air-Software-Update) and bootloader is discussed in a later section.
+One of the core features of the software is the possibility to load different software versions from the flash memory of the [MCU](https://github.com/DelfiSpace/Delfi-PQ/wiki/Microcontroller). The specific workflow of the [OTA Software Update](https://github.com/DelfiSpace/DelfiPQcore/wiki/Over-The-Air-Software-Update) and the bootloader are discussed in a later section.
 
 # Get Hardware Status
 
