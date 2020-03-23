@@ -19,7 +19,7 @@ After the operating system has completed it’s boot steps it starts a continuou
 
 # Tasks & Services
 
-After the operating system is started, tasks can be executed. Any processing/data collection or any other action executed by the device is preferably described as a [_‘Task’_](https://github.com/DelfiSpace/DelfiPQcore/blob/master/Task.cpp). A task consists of an Initializer Function, a function executed once during the initialization of the Scheduler (Task Manager), and a User Function, the function executed every Iteration of the Task. Lastly, the task has an Execution Flag, raising this flag will tell the Task Manager that this Task is ready for execution. If the Execution Flag is not raised, the Task will not be executed and ‘skipped’ by the Task Manager. The Execution Flag can be raised either externally by another task or using any interrupt routine, this action will henceforth be called ‘notifying’ a Task.
+After the operating system is started, tasks can be executed. Any processing/data collection or any other action executed by the device is preferably described as a [Task](https://github.com/DelfiSpace/DelfiPQcore/blob/master/Task.cpp). A task consists of an _Initializer Function_, a function executed once during the initialization of the Scheduler (Task Manager), and a _User Function_, the function executed every Iteration of the Task. Lastly, the task has an _Execution Flag_, raising this flag will tell the Task Manager that this Task is ready for execution. If the _Execution Flag_ is not raised, the Task will not be executed and ‘skipped’ by the Task Manager. The Execution Flag can be raised either externally by another task or using any interrupt routine, this action will henceforth be called ‘notifying’ a Task.
 
 # PeriodicTasks
 
