@@ -7,7 +7,7 @@ The [DelfiPQCore](https://github.com/DelfiSpace/DelfiPQcore) was initially plann
 This step should initialize the critical hardware components of the module. This ranges from general hardware in the MCU, such as initializing the clocks and busses, to specific hardware for this module, such as current sensors.
 
 # Execute Bootloader Routine
-One of the core features of the software is the possibility to load different software versions from the flash memory of the MCU. The specific workflow of the OTA Update and bootloader is discussed in a later section.
+One of the core features of the software is the possibility to load different software versions from the flash memory of the MCU. The specific workflow of the [OTA Software Update](https://github.com/DelfiSpace/DelfiPQcore/wiki/Over-The-Air-Software-Update) and bootloader is discussed in a later section.
 
 # Get Hardware Status
 
@@ -15,11 +15,11 @@ As soon as possible in the startup routine, critical hardware status indicators 
 
 # Task Execution Routine
 
-After the operating system has completed it’s boot steps it starts a continuous task execution routine, which can be considered a simple non-preemptive, non-prioritized, linear scheduler (round-robin). This is discussed further in a later section.
+After the operating system has completed it’s boot steps it starts a continuous task execution routine, which can be considered a simple non-preemptive, non-prioritized, linear scheduler ([Round Robin](https://en.wikipedia.org/wiki/Round-robin_scheduling)). This is discussed further in a later section.
 
 # Tasks & Services
 
-After the operating system is started, tasks can be executed. Any processing/data collection or any other action executed by the device is preferably described as a [_‘Task’_](https://github.com/DelfiSpace/DelfiPQcore/blob/master/Task.cpp). A task consists of an Initializer Function, a function executed once during the initialization of the Scheduler (Task Manager), and a User Function, the function executed every Iteration of the Task. Lastly, the task has an Execution Flag, raising this flag will tell the Task Manager that this Task is ready for execution. If the Execution Flag is not raised, the Task will not be executed and ‘skipped’ by the Task Manager. The Execution Flag can be raised either externally by another task or using any interrupt routine, this action will henceforth be called ‘notifying’ a Task.
+After the operating system is started, tasks can be executed. Any processing/data collection or any other action executed by the device is preferably described as a [Task](https://github.com/DelfiSpace/DelfiPQcore/blob/master/Task.cpp). A task consists of an _Initializer Function_, a function executed once during the initialization of the Scheduler ([Task Manager](https://github.com/DelfiSpace/DelfiPQcore/blob/master/TaskManager.cpp)), and a _User Function_, the function executed every Iteration of the Task. Lastly, the task has an _Execution Flag_, raising this flag will tell the Task Manager that this Task is ready for execution. If the _Execution Flag_ is not raised, the Task will not be executed and ‘skipped’ by the Task Manager. The Execution Flag can be raised either externally by another task or using any interrupt routine, this action will henceforth be called ‘notifying’ a Task.
 
 # PeriodicTasks
 
