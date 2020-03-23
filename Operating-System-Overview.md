@@ -23,6 +23,6 @@ After the operating system is started, tasks can be executed. Any processing/dat
 
 # PeriodicTasks
 
-Some tasks will require periodic execution, and there might not be any clear external trigger available to notify such tasks (such as a Telemetry collection Task). Such a [Task](https://github.com/DelfiSpace/DelfiPQcore/blob/master/Task.cpp) can be defined as a [PeriodicTask](https://github.com/DelfiSpace/DelfiPQcore/blob/master/PeriodicTask.cpp), these tasks include another parameter which contains the required amount of ‘counts’ for the task to be notified (currently, 1 ‘count’  is approximately 0.1 second ). An external object, the [TaskNotifier](https://github.com/DelfiSpace/DelfiPQcore/blob/master/TaskNotifier.cpp), will notify the period tasks assigned to it using an interrupt routine.
+Some tasks will require periodic execution, and there might not be any clear external trigger available to notify such tasks (such as a Telemetry collection Task). Such a [Task](https://github.com/DelfiSpace/DelfiPQcore/blob/master/Task.cpp) can be defined as a [PeriodicTask](https://github.com/DelfiSpace/DelfiPQcore/blob/master/PeriodicTask.cpp), these tasks include another parameter which contains the required amount of ‘counts’ for the task to be notified (currently, 1 ‘count’  is approximately 0.1 second ). An external object, the [PeriodicTaskNotifier](https://github.com/DelfiSpace/DelfiPQcore/blob/master/PeriodicTaskNotifier.cpp), will notify the period tasks assigned to it using an interrupt routine.
 
 
