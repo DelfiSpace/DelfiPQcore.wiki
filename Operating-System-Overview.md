@@ -23,8 +23,6 @@ After the operating system is started, tasks can be executed. Any processing/dat
 * an _Initializer Function_, a function executed once during the initialization of the Scheduler ([Task Manager](https://github.com/DelfiSpace/DelfiPQcore/blob/master/TaskManager.cpp)), 
 * a _User Function_, the function executed every Iteration of the Task. 
 
-https://github.com/DelfiSpace/DelfiPQcore/blob/7101163b09f5a68eece10c4309a7efc1bee63559/Task.cpp#L12-L22
-
 Lastly, the task has an _Execution Flag_, raising this flag will tell the [Task Manager](https://github.com/DelfiSpace/DelfiPQcore/blob/master/TaskManager.cpp) that this [Task](https://github.com/DelfiSpace/DelfiPQcore/blob/master/Task.cpp) is ready for execution. If the _Execution Flag_ is not raised, the Task will not be executed and ‘skipped’ by the [Task Manager](https://github.com/DelfiSpace/DelfiPQcore/blob/master/TaskManager.cpp). The _Execution Flag_ can be raised either externally by another task or using any interrupt routine, this action will henceforth be called ‘notifying’ a [Task](https://github.com/DelfiSpace/DelfiPQcore/blob/master/Task.cpp).
 
 # PeriodicTasks
