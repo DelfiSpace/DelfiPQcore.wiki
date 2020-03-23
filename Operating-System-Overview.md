@@ -1,5 +1,7 @@
 The [DelfiPQCore](https://github.com/DelfiSpace/DelfiPQcore) was initially planned as a simple group of helper functions but has gradually evolved into a simple and light-weight satellite operating system.
 
+[[/images/OSOverview.png|Operating System Overview]]
+
 # Initialize Hardware
 
 This step should initialize the critical hardware components of the module. This ranges from general hardware in the MCU, such as initializing the clocks and busses, to specific hardware for this module, such as current sensors.
